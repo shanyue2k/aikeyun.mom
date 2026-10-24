@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1e3a8a" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- 背景圆角底色 -->
+  <rect width="64" height="64" rx="16" fill="url(#skyGrad)"/>
+
+  <!-- 萌萌白云主体 -->
+  <g filter="url(#softShadow)">
+    <path d="M47 38.5 C47 43.5 43 47 38 47 L24 47 C18.5 47 14 42.5 14 37 C14 32.2 17.5 28.2 22.2 27.2 C23.5 20.8 29.2 16 36 16 C43.8 16 50.1 22 50.5 29.8 C53.5 31.2 55.5 34.2 55.5 37.8 C55.5 42.5 51.5 46.5 47 46.5" 
+          fill="url(#cloudGrad)"/>
+    <!-- 云朵泡泡修饰圆 -->
+    <circle cx="25" cy="36" r="10" fill="#ffffff"/>
+    <circle cx="36" cy="30" r="13" fill="#ffffff"/>
+    <circle cx="45" cy="38" r="9" fill="#ffffff"/>
+    <circle cx="33" cy="38" r="10" fill="#ffffff"/>
+  </g>
+
+  <!-- 萌萌科技护目镜 (发光青色) -->
+  <g>
+    <!-- 护目镜镜框 -->
+    <rect x="23" y="30" width="24" height="7" rx="3.5" fill="#0284c7" opacity="0.9"/>
+    <!-- 左右双镜片反光 -->
+    <rect x="25" y="31.5" width="8" height="4" rx="2" fill="#38bdf8"/>
+    <rect x="36" y="31.5" width="8" height="4" rx="2" fill="#38bdf8"/>
+    <!-- 镜片白色高光点 -->
+    <circle cx="27" cy="33" r="1" fill="#ffffff"/>
+    <circle cx="38" cy="33" r="1" fill="#ffffff"/>
+  </g>
+
+  <!-- 腮红与微笑 -->
+  <circle cx="24" cy="40" r="2.2" fill="#f472b6" opacity="0.6"/>
+  <circle cx="46" cy="40" r="2.2" fill="#f472b6" opacity="0.6"/>
+  <!-- 微笑嘴巴 -->
+  <path d="M32 40 Q35 43 38 40" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- 顶部加速小光芒 -->
+  <circle cx="49" cy="19" r="1.5" fill="#fef08a"/>
+  <path d="M49 15 L49 23 M45 19 L53 19" stroke="#fef08a" stroke-width="1" stroke-linecap="round"/>
+</svg>
